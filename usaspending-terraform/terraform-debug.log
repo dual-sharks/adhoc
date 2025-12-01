@@ -1,0 +1,26 @@
+2025-11-25T17:54:16.154-0600 [INFO]  Terraform version: 1.14.0
+2025-11-25T17:54:16.154-0600 [DEBUG] using github.com/hashicorp/go-tfe v1.94.0
+2025-11-25T17:54:16.154-0600 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2025-11-25T17:54:16.154-0600 [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2025-11-25T17:54:16.154-0600 [DEBUG] using github.com/zclconf/go-cty v1.16.3
+2025-11-25T17:54:16.154-0600 [INFO]  Go runtime version: go1.25.4
+2025-11-25T17:54:16.154-0600 [INFO]  CLI args: []string{"terraform", "providers", "schema", "-json"}
+2025-11-25T17:54:16.154-0600 [DEBUG] Attempting to open CLI config file: /Users/kerimtricic/.terraformrc
+2025-11-25T17:54:16.154-0600 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2025-11-25T17:54:16.154-0600 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2025-11-25T17:54:16.154-0600 [DEBUG] ignoring non-existing provider search directory /Users/kerimtricic/.terraform.d/plugins
+2025-11-25T17:54:16.154-0600 [DEBUG] ignoring non-existing provider search directory /Users/kerimtricic/Library/Application Support/io.terraform/plugins
+2025-11-25T17:54:16.154-0600 [DEBUG] ignoring non-existing provider search directory /Library/Application Support/io.terraform/plugins
+2025-11-25T17:54:16.158-0600 [INFO]  CLI command args: []string{"providers", "schema", "-json"}
+2025-11-25T17:54:21.182-0600 [DEBUG] checking for provisioner in "."
+2025-11-25T17:54:21.182-0600 [DEBUG] checking for provisioner in "/Users/kerimtricic/bin"
+2025-11-25T17:54:21.218-0600 [DEBUG] created provider logger: level=debug
+2025-11-25T17:54:21.218-0600 [INFO]  provider: configuring client automatic mTLS
+2025-11-25T17:54:21.248-0600 [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/hashicorp/aws/5.100.0/darwin_amd64/terraform-provider-aws_v5.100.0_x5 args=[".terraform/providers/registry.terraform.io/hashicorp/aws/5.100.0/darwin_amd64/terraform-provider-aws_v5.100.0_x5"]
+2025-11-25T17:54:21.261-0600 [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/hashicorp/aws/5.100.0/darwin_amd64/terraform-provider-aws_v5.100.0_x5 pid=73436
+2025-11-25T17:54:21.262-0600 [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/5.100.0/darwin_amd64/terraform-provider-aws_v5.100.0_x5
+2025-11-25T17:54:21.416-0600 [DEBUG] provider.terraform-provider-aws_v5.100.0_x5: assertion failed [arm_interval().contains(address)]: code fragment does not contain the given arm address
+2025-11-25T17:54:21.416-0600 [DEBUG] provider.terraform-provider-aws_v5.100.0_x5: (CodeFragmentMetadata.cpp:53 instruction_extents_for_arm_address)
+2025-11-25T17:55:21.266-0600 [WARN]  provider: plugin failed to exit gracefully
+2025-11-25T17:55:21.267-0600 [DEBUG] provider.terraform-provider-aws_v5.100.0_x5:  
+2025-11-25T17:55:21.268-0600 [ERROR] provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/5.100.0/darwin_amd64/terraform-provider-aws_v5.100.0_x5 id=73436 error="signal: killed"

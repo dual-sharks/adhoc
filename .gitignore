@@ -1,0 +1,5 @@
+usaspending-key.pem
+*.pem
+usaspending-terraform/.terraform
+usaspending-terraform/.terraform/
+*.pem
